@@ -1,5 +1,5 @@
 module apple-music-cardgen
 
-go 1.27.4
+go 1.27.5
 
 require golang.org/x/image v0.49.0
